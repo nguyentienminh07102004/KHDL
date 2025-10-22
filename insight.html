@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hành Trình Tìm Việc Tại TopCV 2024</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #8b5cf6;
+            --accent: #06b6d4;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --light: #f8fafc;
+            --dark: #1e293b;
+            --gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-alt: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        .hero {
+            min-height: 100vh;
+            background: var(--gradient);
+            position: relative;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><defs><radialGradient id="a" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="rgba(255,255,255,0.1)"/><stop offset="100%" stop-color="rgba(255,255,255,0)"/></radialGradient></defs><rect width="1200" height="800" fill="url(%23a)"/><circle fill="rgba(255,255,255,0.05)" cx="200" cy="200" r="100"/><circle fill="rgba(255,255,255,0.03)" cx="900" cy="300" r="150"/><circle fill="rgba(255,255,255,0.02)" cx="1000" cy="600" r="80"/></svg>');
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(45deg, #ffffff, #e2e8f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .lead {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-bottom: 3rem;
+        }
+
+        .cta-primary {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.3);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .cta-primary:hover {
+            background: white;
+            color: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        .container-fluid { max-width: 1200px; }
+
+        .chapter {
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .chapter:nth-child(even) {
+            background: var(--light);
+        }
+
+        .chapter-card {
+            background: white;
+            border-radius: 24px;
+            padding: 60px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+            border: 1px solid rgba(255,255,255,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .chapter-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: var(--gradient);
+        }
+
+        .chapter-title {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .chapter-title::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--primary);
+            border-radius: 50%;
+        }
+
+        .metric-display {
+            font-size: 6rem;
+            font-weight: 800;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .metric-label {
+            font-size: 1.2rem;
+            color: #64748b;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .highlight-card {
+            background: var(--gradient-alt);
+            color: white;
+            padding: 30px;
+            border-radius: 16px;
+            margin: 30px 0;
+            text-align: center;
+            font-size: 1.1rem;
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(16,185,129,0.3);
+        }
+
+        .timeline {
+            position: relative;
+            margin: 80px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--gradient);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin: 60px 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .timeline-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            z-index: 2;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+            margin-left: 40px;
+            flex: 1;
+            position: relative;
+        }
+
+        .timeline-content h4 {
+            font-size: 1.8rem;
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .cta-grid {
+            margin-top: 60px;
+        }
+
+        .cta-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            height: 100%;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 0;
+        }
+
+        .cta-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+            border-color: var(--primary);
+        }
+
+        .cta-card:hover::before {
+            opacity: 0.05;
+        }
+
+        .cta-card-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-card h5 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        .cta-card .btn {
+            margin-top: 20px;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-weight: 600;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .cta-primary .btn { background: var(--primary); color: white; }
+        .cta-success .btn { background: var(--success); color: white; }
+        .cta-warning .btn { background: var(--warning); color: white; }
+
+        .cta-card:hover .btn {
+            transform: scale(1.05);
+        }
+
+        .footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+            text-align: center;
+        }
+
+        .footer small {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before { left: 30px; }
+            .timeline-item { flex-direction: column; margin-left: 60px; }
+            .timeline-content { margin-left: 0; margin-top: 30px; }
+            .chapter-card { padding: 40px 20px; }
+            .chapter-title { font-size: 2rem; }
+            .metric-display { font-size: 4rem; }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+<section class="hero">
+    <div class="hero-content">
+        <h1>Hành Trình Tìm Việc 2024</h1>
+        <p class="lead">Khám phá 217 vị trí HOT từ TopCV - Nơi tương lai nghề nghiệp của bạn bắt đầu</p>
+        <a href="#journey" class="cta-primary">Bắt Đầu Hành Trình</a>
+    </div>
+</section>
+
+<div class="container-fluid px-4" id="journey">
+    <section class="chapter">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="chapter-card text-center fade-in">
+                        <h2 class="chapter-title">Chapter 1: Thị Trường Việc Làm</h2>
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <p class="lead fs-4">217 vị trí việc làm đang chờ bạn tại TopCV</p>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="metric-display">73%</div>
+                                <div class="metric-label">Jobs thuộc Other Category</div>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            Đa dạng cơ hội cho mọi ngành nghề
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="chapter">
+        <div class="container">
+            <div class="timeline">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <h2 class="text-center mb-5 chapter-title">Hành Trình Địa Lý Việc Làm</h2>
+
+                        <div class="timeline-item fade-in">
+                            <div class="timeline-icon">1</div>
+                            <div class="timeline-content">
+                                <h4>Bình Dương</h4>
+                                <div class="metric-display">50</div>
+                                <div class="metric-label">Vị trí số 1</div>
+                                <p class="mb-0 text-muted">Trung tâm công nghiệp mới</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item fade-in">
+                            <div class="timeline-icon">2</div>
+                            <div class="timeline-content">
+                                <h4>Hà Nội</h4>
+                                <div class="metric-display">45</div>
+                                <div class="metric-label">Thủ đô việc làm</div>
+                                <p class="mb-0 text-muted">Cơ hội văn phòng đa dạng</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item fade-in">
+                            <div class="timeline-icon">3</div>
+                            <div class="timeline-content">
+                                <h4>TP.HCM</h4>
+                                <div class="metric-display">42</div>
+                                <div class="metric-label">Kinh tế sôi động</div>
+                                <p class="mb-0 text-muted">Finance & Technology</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="chapter">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="chapter-card fade-in">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <h2 class="chapter-title">Chapter 2: Mức Lương Trung Bình</h2>
+                                <p class="lead fs-4">Bạn sẽ nhận được mức thu nhập hấp dẫn</p>
+                            </div>
+                            <div class="col-md-6 text-center">
+                                <div class="metric-display">24.3M</div>
+                                <div class="metric-label">VND/tháng</div>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            Top 30% jobs trên 20 triệu - Cơ hội thu nhập cao
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="chapter">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="chapter-card fade-in">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <h2 class="chapter-title">Chapter 3: Yêu Cầu Kinh Nghiệm</h2>
+                                <p class="lead fs-4">Cơ hội rộng mở cho người mới bắt đầu</p>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="metric-display">42%</div>
+                                <div class="metric-label">Jobs không yêu cầu kinh nghiệm</div>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            1-2 năm kinh nghiệm chiếm 35% jobs
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="chapter py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center fade-in">
+                    <h2 class="chapter-title mb-5">Bước Tiếp Theo Của Bạn</h2>
+                    <p class="lead fs-4 mb-5">Với 217 cơ hội đang chờ, đừng bỏ lỡ!</p>
+
+                    <div class="row g-4 cta-grid">
+                        <div class="col-md-4">
+                            <div class="cta-card cta-primary">
+                                <div class="cta-card-content">
+                                    <h5>Tải Dữ Liệu</h5>
+                                    <p>CSV đầy đủ 217 jobs</p>
+                                    <a href="topcv_jobs_data.csv" class="btn" download>Download CSV</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="cta-card cta-success">
+                                <div class="cta-card-content">
+                                    <h5>Xem Phân Tích</h5>
+                                    <p>Báo cáo chi tiết 7 charts</p>
+                                    <a href="topcv_jobs_analysis.html" class="btn">Xem Report</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="cta-card cta-warning">
+                                <div class="cta-card-content">
+                                    <h5>Tìm Job Ngay</h5>
+                                    <p>Truy cập TopCV</p>
+                                    <a href="https://www.topcv.vn/viec-lam" target="_blank" class="btn">Tìm Việc</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<footer class="footer">
+    <div class="container">
+        <p>Phân tích bởi Data Team | October 2024</p>
+        <small>217 jobs × Unlimited Opportunities = YOUR FUTURE</small>
+    </div>
+</footer>
+
+<script>
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => {
+        observer.observe(el);
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
+</body>
+</html>
