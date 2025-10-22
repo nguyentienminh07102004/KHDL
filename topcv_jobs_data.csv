@@ -1,236 +1,201 @@
-job_title,location,salary,company,experience,job_type,post_date,title_length,word_count,year,month,day,is_it_job,is_marketing_job,is_sales_job,salary_numeric,experience_level,category,salary_category
-nhân viên triển khai dự án,Đà Nẵng,20-30 triệu,Công ty A,Không yêu cầu,Full-time,2024-01-01,26,6,2024,1,1,True,False,False,12.975459708481427,0,IT,Medium-High
-trình dược viên otc,Đà Nẵng,15-20 triệu,VinGroup,3-5 năm,Part-time,2024-01-01,19,4,2024,1,1,False,False,False,26.293473670422678,2,Other,Medium-Low
-giáo vụ,Đà Nẵng,20-30 triệu,Công ty A,3-5 năm,Remote,2024-01-02,7,2,2024,1,2,False,False,False,14.970488764698704,2,Other,Medium-High
-giáo viên chủ nhiệm,Hà Nội,Thương lượng,Viettel,>5 năm,Part-time,2024-01-03,19,4,2024,1,3,False,False,False,,3,Other,Negotiable
-content creator,Bình Dương,15-20 triệu,FPT,1-2 năm,Remote,2024-01-03,15,2,2024,1,3,False,True,False,38.08184967329262,1,Marketing,Medium-Low
-tiếng hàn,Hà Nội,15-20 triệu,Công ty B,3-5 năm,Full-time,2024-01-03,9,2,2024,1,3,False,False,False,28.388607206613518,2,Other,Medium-Low
-content tiktok,Hà Nội,Thương lượng,Viettel,Không yêu cầu,Part-time,2024-01-09,14,2,2024,1,9,False,True,False,,0,Marketing,Negotiable
-hành chính (level quản lý),TP. HCM,20-30 triệu,Công ty A,1-2 năm,Part-time,2024-01-11,26,5,2024,1,11,False,False,False,14.260706077672328,1,Other,Medium-High
-chăm sóc khách hàng,Đồng Nai,Thương lượng,Công ty A,>5 năm,Full-time,2024-01-13,19,4,2024,1,13,False,False,False,,3,Other,Negotiable
-tài chính ngân hàng,Đồng Nai,Thương lượng,Viettel,Không yêu cầu,Remote,2024-01-14,19,4,2024,1,14,False,False,False,,0,Other,Negotiable
-kế toán công nợ,TP. HCM,Thương lượng,Công ty A,>5 năm,Remote,2024-01-15,15,4,2024,1,15,False,False,False,,3,Other,Negotiable
-it helpdesk/it support,TP. HCM,15-20 triệu,Công ty A,>5 năm,Remote,2024-01-16,22,3,2024,1,16,True,False,False,30.63009245432632,3,IT,Medium-Low
-thực tập sinh kinh doanh,Bình Dương,10-15 triệu,FPT,1-2 năm,Remote,2024-01-18,24,5,2024,1,18,False,False,True,21.05119934993687,1,Sales,Low
-mua hàng,TP. HCM,Thương lượng,FPT,3-5 năm,Remote,2024-01-19,8,2,2024,1,19,False,False,False,,2,Other,Negotiable
-biên phiên dịch tiếng hàn,Bình Dương,Thương lượng,FPT,1-2 năm,Remote,2024-01-20,25,5,2024,1,20,False,False,False,,1,Other,Negotiable
-giám đốc điều hành,Bình Dương,Thương lượng,Công ty B,Không yêu cầu,Remote,2024-01-21,18,4,2024,1,21,False,False,False,,0,Other,Negotiable
-biên phiên dịch tiếng nhật,Đà Nẵng,30+ triệu,Viettel,Không yêu cầu,Part-time,2024-01-22,26,5,2024,1,22,False,False,False,37.64148686748499,0,Other,High
-nhân viên lễ tân,Đồng Nai,10-15 triệu,FPT,Không yêu cầu,Remote,2024-01-24,16,4,2024,1,24,False,False,False,14.748198311126973,0,Other,Low
-nhân viên kế toán,TP. HCM,Thương lượng,Công ty A,Không yêu cầu,Remote,2024-01-24,17,4,2024,1,24,False,False,False,,0,Other,Negotiable
-trợ lý tiếng trung,Bình Dương,30+ triệu,Công ty A,3-5 năm,Full-time,2024-01-24,18,4,2024,1,24,False,False,False,25.598159603489457,2,Other,High
-giáo viên ngữ văn,Hà Nội,20-30 triệu,FPT,3-5 năm,Full-time,2024-01-26,17,4,2024,1,26,False,False,False,17.72201583636784,2,Other,Medium-High
-designer,Đồng Nai,20-30 triệu,Công ty B,1-2 năm,Part-time,2024-01-31,8,1,2024,1,31,False,False,False,13.588835097561919,1,Other,Medium-High
-nhân viên chăm sóc khách hàng tiếng hàn,Bình Dương,Thương lượng,VinGroup,3-5 năm,Full-time,2024-02-01,39,8,2024,2,1,False,False,False,,2,Other,Negotiable
-nhân viên telesale,Bình Dương,30+ triệu,Công ty B,>5 năm,Part-time,2024-02-03,18,3,2024,2,3,False,False,False,33.601813403127856,3,Other,High
-nhân viên google ads,Bình Dương,15-20 triệu,FPT,Không yêu cầu,Remote,2024-02-04,20,4,2024,2,4,False,True,False,29.230451166008912,0,Marketing,Medium-Low
-key account,TP. HCM,15-20 triệu,Công ty B,>5 năm,Remote,2024-02-05,11,2,2024,2,5,False,False,False,19.48427912766362,3,Other,Medium-Low
-thu ngân,Đồng Nai,30+ triệu,Công ty A,3-5 năm,Full-time,2024-02-06,8,2,2024,2,6,False,False,False,16.40725104024615,2,Other,High
-lập trình viên android,Bình Dương,30+ triệu,Công ty A,Không yêu cầu,Part-time,2024-02-14,22,4,2024,2,14,True,False,False,32.736942843636314,0,IT,High
-trưởng phòng marketing,Đà Nẵng,10-15 triệu,Công ty B,Không yêu cầu,Full-time,2024-02-14,22,3,2024,2,14,False,True,False,33.532407929201504,0,Marketing,Low
-content,Đồng Nai,10-15 triệu,Công ty A,1-2 năm,Part-time,2024-02-15,7,1,2024,2,15,False,True,False,15.33442867795964,1,Marketing,Low
-game developer,Đà Nẵng,Thương lượng,Công ty A,Không yêu cầu,Remote,2024-02-17,14,2,2024,2,17,True,False,False,,0,IT,Negotiable
-quản lý danh mục đầu tư,Hà Nội,10-15 triệu,FPT,1-2 năm,Full-time,2024-02-18,23,6,2024,2,18,False,False,False,27.377907711191497,1,Other,Low
-sales logistics,Bình Dương,Thương lượng,Viettel,>5 năm,Remote,2024-02-19,15,2,2024,2,19,False,False,True,,3,Sales,Negotiable
-area sales manager,Bình Dương,Thương lượng,FPT,3-5 năm,Full-time,2024-02-20,18,3,2024,2,20,False,False,True,,2,Sales,Negotiable
-machine learning,Hà Nội,Thương lượng,VinGroup,1-2 năm,Part-time,2024-02-22,16,2,2024,2,22,False,False,False,,1,Other,Negotiable
-python,TP. HCM,10-15 triệu,Công ty B,>5 năm,Full-time,2024-02-24,6,1,2024,2,24,False,False,False,13.004499890174783,3,Other,Low
-nhân viên văn thư,Bình Dương,15-20 triệu,VinGroup,3-5 năm,Remote,2024-02-26,17,4,2024,2,26,False,False,False,33.62360907408289,2,Other,Medium-Low
-giảng viên tiếng anh,Hà Nội,30+ triệu,FPT,1-2 năm,Part-time,2024-03-01,20,4,2024,3,1,False,False,False,16.460516393284248,1,Other,High
-nhân viên nhắc phí,Đồng Nai,15-20 triệu,VinGroup,Không yêu cầu,Part-time,2024-03-04,18,4,2024,3,4,False,False,False,39.65153264594679,0,Other,Medium-Low
-điều dưỡng,Hà Nội,30+ triệu,Công ty A,Không yêu cầu,Remote,2024-03-08,10,2,2024,3,8,False,False,False,35.18769047070893,0,Other,High
-kiểm toán nội bộ,Bình Dương,10-15 triệu,Viettel,3-5 năm,Remote,2024-03-09,16,4,2024,3,9,False,False,False,34.33820360313463,2,Other,Low
-leader ads,TP. HCM,10-15 triệu,FPT,1-2 năm,Remote,2024-03-09,10,2,2024,3,9,False,True,False,20.858428147382384,1,Marketing,Low
-nhân viên vận hành,Hà Nội,20-30 triệu,VinGroup,Không yêu cầu,Remote,2024-03-10,18,4,2024,3,10,False,False,False,26.722794916658504,0,Other,Medium-High
-lập trình viên vuejs,Hà Nội,30+ triệu,Viettel,1-2 năm,Part-time,2024-03-11,20,4,2024,3,11,True,False,False,29.543130889630113,1,IT,High
-nhân viên phân tích kinh doanh,Đà Nẵng,30+ triệu,VinGroup,1-2 năm,Part-time,2024-03-12,30,6,2024,3,12,False,False,True,31.690232694175474,1,Sales,High
-biên phiên dịch tiếng trung,Bình Dương,20-30 triệu,Công ty A,1-2 năm,Remote,2024-03-13,27,5,2024,3,13,False,False,False,26.962304645271228,1,Other,Medium-High
-giám đốc khối khách hàng cá nhân,Đà Nẵng,Thương lượng,VinGroup,3-5 năm,Full-time,2024-03-16,32,7,2024,3,16,False,False,False,,2,Other,Negotiable
-trưởng nhóm marketing,Đà Nẵng,15-20 triệu,Công ty B,1-2 năm,Part-time,2024-03-18,21,3,2024,3,18,False,True,False,31.42425146445899,1,Marketing,Medium-Low
-giáo viên tiếng nhật,TP. HCM,Thương lượng,Viettel,3-5 năm,Full-time,2024-03-19,20,4,2024,3,19,False,False,False,,2,Other,Negotiable
-quan tri kenh youtube,Đà Nẵng,10-15 triệu,Công ty B,>5 năm,Part-time,2024-03-22,21,4,2024,3,22,False,False,False,16.63905543044395,3,Other,Low
-cloud,Bình Dương,15-20 triệu,FPT,3-5 năm,Remote,2024-03-22,5,1,2024,3,22,False,False,False,28.005152378477113,2,Other,Medium-Low
-cyber security,Hà Nội,10-15 triệu,Viettel,Không yêu cầu,Full-time,2024-03-26,14,2,2024,3,26,True,False,False,19.97210610727489,0,IT,Low
-hành chính,Hà Nội,30+ triệu,Viettel,3-5 năm,Remote,2024-03-29,10,2,2024,3,29,False,False,False,36.3526660638786,2,Other,High
-giám sát bán hàng,Hà Nội,30+ triệu,Công ty A,Không yêu cầu,Part-time,2024-04-02,17,4,2024,4,2,False,False,True,38.24955556331506,0,Sales,High
-blockchain,Bình Dương,20-30 triệu,Viettel,1-2 năm,Remote,2024-04-02,10,1,2024,4,2,True,False,False,21.355824847035766,1,IT,Medium-High
-bán hàng showroom,Đà Nẵng,Thương lượng,VinGroup,3-5 năm,Remote,2024-04-04,17,3,2024,4,4,False,False,True,,2,Sales,Negotiable
-nhân sự/hr,TP. HCM,20-30 triệu,Công ty A,Không yêu cầu,Full-time,2024-04-05,10,2,2024,4,5,False,False,False,10.967645662789828,0,Other,Medium-High
-kinh doanh ngoại hối,Đà Nẵng,Thương lượng,Công ty B,3-5 năm,Full-time,2024-04-06,20,4,2024,4,6,False,False,True,,2,Sales,Negotiable
-tiếng nhật,Đà Nẵng,30+ triệu,FPT,1-2 năm,Part-time,2024-04-08,10,2,2024,4,8,False,False,False,13.252349581372751,1,Other,High
-nhân viên mua hàng/nhân viên thu mua,Đồng Nai,Thương lượng,Viettel,3-5 năm,Full-time,2024-04-08,36,7,2024,4,8,False,False,False,,2,Other,Negotiable
-tiếng anh,TP. HCM,30+ triệu,FPT,1-2 năm,Part-time,2024-04-12,9,2,2024,4,12,False,False,False,21.96653085220221,1,Other,High
-trưởng phòng ngân hàng,Đồng Nai,Thương lượng,Công ty A,1-2 năm,Full-time,2024-04-14,22,4,2024,4,14,False,False,False,,1,Other,Negotiable
-nhân viên kho,Hà Nội,20-30 triệu,VinGroup,1-2 năm,Part-time,2024-04-15,13,3,2024,4,15,False,False,False,37.44901497323014,1,Other,Medium-High
-copywriter/copywriting,Bình Dương,30+ triệu,Viettel,Không yêu cầu,Remote,2024-04-16,22,1,2024,4,16,True,False,False,33.73750763011863,0,IT,High
-nhân viên chăm sóc khách hàng,Hà Nội,15-20 triệu,Công ty B,Không yêu cầu,Full-time,2024-04-19,29,6,2024,4,19,False,False,False,17.91816970836613,0,Other,Medium-Low
-digital marketing,Đồng Nai,10-15 triệu,FPT,3-5 năm,Remote,2024-04-20,17,2,2024,4,20,True,True,False,32.241518197984796,2,IT,Low
-lập trình viên javascript,Hà Nội,15-20 triệu,Công ty B,>5 năm,Remote,2024-04-21,25,4,2024,4,21,True,False,False,28.921220073897715,3,IT,Medium-Low
-bất động sản,TP. HCM,20-30 triệu,VinGroup,>5 năm,Part-time,2024-04-21,12,3,2024,4,21,False,False,False,27.43641603768123,3,Other,Medium-High
-giám đốc tài chính,Hà Nội,20-30 triệu,Công ty A,Không yêu cầu,Part-time,2024-04-21,18,4,2024,4,21,False,False,False,17.234899442127897,0,Other,Medium-High
-nhân viên quan hệ khách hàng,Đà Nẵng,30+ triệu,VinGroup,Không yêu cầu,Remote,2024-04-22,28,6,2024,4,22,False,False,False,29.776053765828536,0,Other,High
-hoạch định tài chính,TP. HCM,10-15 triệu,Viettel,1-2 năm,Part-time,2024-04-23,20,4,2024,4,23,False,False,False,35.433512313728336,1,Other,Low
-unity developer,Đà Nẵng,30+ triệu,Viettel,1-2 năm,Remote,2024-04-27,15,2,2024,4,27,True,False,False,29.568801320591547,1,IT,High
-regional sales manager,TP. HCM,Thương lượng,VinGroup,>5 năm,Remote,2024-04-28,22,3,2024,4,28,False,False,True,,3,Sales,Negotiable
-chuyên viên giám định,Bình Dương,10-15 triệu,VinGroup,Không yêu cầu,Full-time,2024-04-28,21,4,2024,4,28,False,False,False,18.6954327272464,0,Other,Low
-nhân viên bán hàng part time,Hà Nội,15-20 triệu,Công ty A,>5 năm,Part-time,2024-04-28,28,6,2024,4,28,False,False,True,23.1584791035575,3,Sales,Medium-Low
-nhân viên logistics,Bình Dương,10-15 triệu,Viettel,3-5 năm,Part-time,2024-04-30,19,3,2024,4,30,False,False,False,14.015501787621028,2,Other,Low
-vận hành sàn tmdt,Đà Nẵng,10-15 triệu,Công ty A,Không yêu cầu,Part-time,2024-05-02,17,4,2024,5,2,False,False,False,30.710173651585333,0,Other,Low
-chuyên viên khách hàng doanh nghiệp,Hà Nội,10-15 triệu,Công ty B,Không yêu cầu,Remote,2024-05-02,35,6,2024,5,2,False,False,False,13.624499574555362,0,Other,Low
-digital marketing (level quản lý),Hà Nội,Thương lượng,Viettel,3-5 năm,Remote,2024-05-02,33,5,2024,5,2,True,True,False,,2,IT,Negotiable
-nhân sự (level nhân viên),Đà Nẵng,10-15 triệu,FPT,3-5 năm,Remote,2024-05-03,25,5,2024,5,3,False,False,False,13.4398530822263,2,Other,Low
-giám đốc hành chính nhân sự,Đà Nẵng,30+ triệu,Công ty B,Không yêu cầu,Part-time,2024-05-04,27,6,2024,5,4,False,False,False,30.407005336977683,0,Other,High
-dược sĩ,Đồng Nai,30+ triệu,Công ty A,Không yêu cầu,Remote,2024-05-06,7,2,2024,5,6,False,False,False,30.003401803671533,0,Other,High
-lập trình front-end,Bình Dương,15-20 triệu,Công ty A,Không yêu cầu,Remote,2024-05-08,19,3,2024,5,8,True,False,False,27.572433774649838,0,IT,Medium-Low
-biên phiên dịch,TP. HCM,Thương lượng,FPT,>5 năm,Remote,2024-05-09,15,3,2024,5,9,False,False,False,,3,Other,Negotiable
-quản lý cấp cao,Hà Nội,Thương lượng,VinGroup,3-5 năm,Part-time,2024-05-12,15,4,2024,5,12,False,False,False,,2,Other,Negotiable
-sales thị trường,Bình Dương,30+ triệu,Viettel,1-2 năm,Part-time,2024-05-12,16,3,2024,5,12,False,False,True,25.680143324998106,1,Sales,High
-golang,Hà Nội,30+ triệu,Công ty A,3-5 năm,Remote,2024-05-14,6,1,2024,5,14,False,False,False,18.407525556453464,2,Other,High
-nhân viên bán vé máy bay,TP. HCM,15-20 triệu,VinGroup,3-5 năm,Full-time,2024-05-16,24,6,2024,5,16,False,False,False,16.861909900063324,2,Other,Medium-Low
-quản lý trình dược viên,Hà Nội,Thương lượng,VinGroup,1-2 năm,Remote,2024-05-17,23,5,2024,5,17,False,False,False,,1,Other,Negotiable
-kế toán bán hàng,Bình Dương,30+ triệu,Công ty B,1-2 năm,Part-time,2024-05-18,16,4,2024,5,18,False,False,True,18.598663345868736,1,Sales,High
-nhân viên kinh doanh ô tô,Hà Nội,30+ triệu,Công ty A,3-5 năm,Part-time,2024-05-19,25,6,2024,5,19,False,False,True,24.294700174810956,2,Sales,High
-đào tạo và phát triển,Bình Dương,20-30 triệu,FPT,3-5 năm,Full-time,2024-05-23,21,5,2024,5,23,False,False,False,17.897836236642547,2,Other,Medium-High
-trưởng phòng tài chính,Bình Dương,Thương lượng,VinGroup,1-2 năm,Part-time,2024-05-25,22,4,2024,5,25,False,False,False,,1,Other,Negotiable
-thực tập sinh nhân sự,Hà Nội,Thương lượng,Công ty A,Không yêu cầu,Full-time,2024-05-25,21,5,2024,5,25,False,False,False,,0,Other,Negotiable
-trình dược viên,Đồng Nai,10-15 triệu,FPT,3-5 năm,Part-time,2024-05-26,15,3,2024,5,26,False,False,False,32.29177652596886,2,Other,Low
-phân tích tài chính,Đồng Nai,30+ triệu,VinGroup,3-5 năm,Remote,2024-05-27,19,4,2024,5,27,False,False,False,33.84259790291421,2,Other,High
-devops,Hà Nội,20-30 triệu,Viettel,3-5 năm,Full-time,2024-06-01,6,1,2024,6,1,False,False,False,37.25043881616823,2,Other,Medium-High
-lập trình viên angularjs,Đồng Nai,10-15 triệu,FPT,>5 năm,Full-time,2024-06-03,24,4,2024,6,3,True,False,False,26.21367297909576,3,IT,Low
-giám đốc ngân hàng,TP. HCM,Thương lượng,Công ty B,1-2 năm,Full-time,2024-06-03,18,4,2024,6,3,False,False,False,,1,Other,Negotiable
-nhân viên kinh doanh y tế,Đà Nẵng,10-15 triệu,FPT,Không yêu cầu,Remote,2024-06-08,25,6,2024,6,8,False,False,True,19.057316962063624,0,Sales,Low
-nhân sự (level quản lý),TP. HCM,Thương lượng,FPT,>5 năm,Part-time,2024-06-11,23,5,2024,6,11,False,False,False,,3,Other,Negotiable
-quản lý kinh doanh,Đà Nẵng,Thương lượng,Công ty B,3-5 năm,Full-time,2024-06-12,18,4,2024,6,12,False,False,True,,2,Sales,Negotiable
-video tiktok,Bình Dương,20-30 triệu,FPT,Không yêu cầu,Part-time,2024-06-14,12,2,2024,6,14,False,False,False,32.97615321807098,0,Other,Medium-High
-thực tập sinh seo,TP. HCM,15-20 triệu,Công ty B,3-5 năm,Part-time,2024-06-16,17,4,2024,6,16,False,True,False,19.475760771354963,2,Marketing,Medium-Low
-nhân viên kỹ thuật,Hà Nội,10-15 triệu,FPT,1-2 năm,Remote,2024-06-17,18,4,2024,6,17,False,False,False,13.79295348177511,1,Other,Low
-giáo viên hóa học,Hà Nội,Thương lượng,VinGroup,1-2 năm,Remote,2024-06-19,17,4,2024,6,19,False,False,False,,1,Other,Negotiable
-thực tập sinh kế toán,TP. HCM,Thương lượng,Công ty A,1-2 năm,Remote,2024-06-22,21,5,2024,6,22,False,False,False,,1,Other,Negotiable
-kỹ sư thiết kế,Hà Nội,Thương lượng,FPT,3-5 năm,Remote,2024-06-27,14,4,2024,6,27,False,False,False,,2,Other,Negotiable
-giáo viên kỹ năng,Bình Dương,30+ triệu,FPT,1-2 năm,Full-time,2024-06-28,17,4,2024,6,28,False,False,False,36.04101800888748,1,Other,High
-nhân viên chế bản,Đà Nẵng,10-15 triệu,FPT,1-2 năm,Part-time,2024-06-29,17,4,2024,6,29,False,False,False,29.926364668939247,1,Other,Low
-giảng viên cntt,Bình Dương,10-15 triệu,Công ty B,>5 năm,Full-time,2024-06-30,15,3,2024,6,30,False,False,False,16.67050548063797,3,Other,Low
-chuyên viên khách hàng cá nhân,Đồng Nai,15-20 triệu,Công ty A,3-5 năm,Remote,2024-07-03,30,6,2024,7,3,False,False,False,17.475597791847335,2,Other,Medium-Low
-livestream tiktok,Hà Nội,20-30 triệu,Công ty B,1-2 năm,Part-time,2024-07-04,17,2,2024,7,4,False,False,False,31.555452956692925,1,Other,Medium-High
-giáo viên,Đà Nẵng,20-30 triệu,VinGroup,1-2 năm,Remote,2024-07-05,9,2,2024,7,5,False,False,False,11.249152392640312,1,Other,Medium-High
-sale xuất nhập khẩu,Đồng Nai,10-15 triệu,FPT,>5 năm,Full-time,2024-07-06,19,4,2024,7,6,False,False,False,11.397719782611093,3,Other,Low
-nhân viên tư vấn,TP. HCM,10-15 triệu,Công ty A,3-5 năm,Remote,2024-07-06,16,4,2024,7,6,False,False,False,10.234781242665811,2,Other,Low
-truyền thông,Bình Dương,15-20 triệu,Công ty B,Không yêu cầu,Part-time,2024-07-08,12,2,2024,7,8,False,False,False,32.56407329151005,0,Other,Medium-Low
-flutter,Đà Nẵng,30+ triệu,Công ty A,3-5 năm,Remote,2024-07-14,7,1,2024,7,14,False,False,False,24.08669338569122,2,Other,High
-giám đốc nhân sự,TP. HCM,30+ triệu,FPT,>5 năm,Remote,2024-07-14,16,4,2024,7,14,False,False,False,14.607432423346992,3,Other,High
-nhân viên nhập liệu,Đồng Nai,10-15 triệu,Viettel,1-2 năm,Part-time,2024-07-14,19,4,2024,7,14,False,False,False,21.661609233310557,1,Other,Low
-ads,Đà Nẵng,10-15 triệu,VinGroup,Không yêu cầu,Full-time,2024-07-15,3,1,2024,7,15,False,True,False,24.536927548082726,0,Marketing,Low
-trợ giảng,Bình Dương,15-20 triệu,Viettel,Không yêu cầu,Part-time,2024-07-16,9,2,2024,7,16,False,False,False,16.93278129280319,0,Other,Medium-Low
-content marketing,Đồng Nai,15-20 triệu,Công ty A,1-2 năm,Remote,2024-07-17,17,2,2024,7,17,False,True,False,24.410837978899657,1,Marketing,Medium-Low
-giám đốc marketing,Hà Nội,10-15 triệu,Viettel,Không yêu cầu,Part-time,2024-07-21,18,3,2024,7,21,False,True,False,31.730226975304664,0,Marketing,Low
-kế toán tổng hợp,Đồng Nai,30+ triệu,FPT,Không yêu cầu,Part-time,2024-07-23,16,4,2024,7,23,False,False,False,15.636976041610117,0,Other,High
-vận hành tiktok,Đà Nẵng,20-30 triệu,Viettel,1-2 năm,Part-time,2024-07-27,15,3,2024,7,27,False,False,False,11.457654316403826,1,Other,Medium-High
-thiết kế nội thất,TP. HCM,15-20 triệu,FPT,>5 năm,Remote,2024-07-29,17,4,2024,7,29,False,False,False,29.572544567407856,3,Other,Medium-Low
-lập trình viên reactjs,Đà Nẵng,Thương lượng,Công ty A,1-2 năm,Remote,2024-07-30,22,4,2024,7,30,True,False,False,,1,IT,Negotiable
-phát triển thị trường,Bình Dương,15-20 triệu,VinGroup,>5 năm,Remote,2024-08-01,21,4,2024,8,1,False,False,False,27.034168569318354,3,Other,Medium-Low
-telemarketing,Bình Dương,15-20 triệu,VinGroup,3-5 năm,Full-time,2024-08-02,13,1,2024,8,2,False,True,False,16.582313051566885,2,Marketing,Medium-Low
-trình dược viên etc,TP. HCM,Thương lượng,Công ty A,>5 năm,Remote,2024-08-02,19,4,2024,8,2,False,False,False,,3,Other,Negotiable
-vàng,Hà Nội,10-15 triệu,VinGroup,Không yêu cầu,Full-time,2024-08-07,4,1,2024,8,7,False,False,False,37.143450779808724,0,Other,Low
-giáo viên tiếng anh,Đồng Nai,15-20 triệu,Viettel,3-5 năm,Part-time,2024-08-07,19,4,2024,8,7,False,False,False,32.48821097909526,2,Other,Medium-Low
-giám đốc hành chính,Hà Nội,20-30 triệu,VinGroup,>5 năm,Remote,2024-08-10,19,4,2024,8,10,False,False,False,13.90005717113823,3,Other,Medium-High
-kế toán trưởng,Bình Dương,20-30 triệu,Viettel,3-5 năm,Part-time,2024-08-10,14,3,2024,8,10,False,False,False,31.75900973302564,2,Other,Medium-High
-kỹ sư dự toán xây dựng,Đà Nẵng,20-30 triệu,Công ty B,Không yêu cầu,Remote,2024-08-11,22,6,2024,8,11,False,False,False,23.682886719325683,0,Other,Medium-High
-django,Đà Nẵng,30+ triệu,FPT,>5 năm,Remote,2024-08-15,6,1,2024,8,15,False,False,False,27.242942285252717,3,Other,High
-kế toán kho,TP. HCM,20-30 triệu,FPT,>5 năm,Full-time,2024-08-18,11,3,2024,8,18,False,False,False,28.98328935768904,3,Other,Medium-High
-.net,Đà Nẵng,30+ triệu,Công ty A,3-5 năm,Part-time,2024-08-18,4,1,2024,8,18,False,False,False,16.397613403938983,2,Other,High
-tuyển dụng,Đồng Nai,10-15 triệu,Công ty A,3-5 năm,Part-time,2024-08-19,10,2,2024,8,19,False,False,False,39.374368155501536,2,Other,Low
-nhân viên r&d,Bình Dương,30+ triệu,Công ty A,3-5 năm,Part-time,2024-08-21,13,3,2024,8,21,False,False,False,38.991262697112276,2,Other,High
-nhân viên tiktok ads,Bình Dương,30+ triệu,Công ty A,1-2 năm,Remote,2024-08-23,20,4,2024,8,23,False,True,False,24.380422201703137,1,Marketing,High
-kỹ sư cơ khí,TP. HCM,20-30 triệu,Công ty A,Không yêu cầu,Part-time,2024-08-24,12,4,2024,8,24,False,False,False,11.469840387546743,0,Other,Medium-High
-trợ lý/thư ký giám đốc,Bình Dương,20-30 triệu,Viettel,Không yêu cầu,Part-time,2024-08-25,22,5,2024,8,25,False,False,False,23.87827958103186,0,Other,Medium-High
-lập trình viên php,Bình Dương,Thương lượng,Công ty B,>5 năm,Part-time,2024-08-28,18,4,2024,8,28,True,False,False,,3,IT,Negotiable
-assistant manager,Đồng Nai,20-30 triệu,VinGroup,3-5 năm,Remote,2024-08-28,17,2,2024,8,28,False,False,False,34.17092299249573,2,Other,Medium-High
-business analyst,Đà Nẵng,15-20 triệu,Công ty B,3-5 năm,Full-time,2024-08-29,16,2,2024,8,29,False,False,False,27.277665212151707,2,Other,Medium-Low
-ai (ariticial intelligence),Đà Nẵng,20-30 triệu,FPT,1-2 năm,Full-time,2024-08-31,27,3,2024,8,31,True,False,False,24.737835625931318,1,IT,Medium-High
-kiểm toán,Hà Nội,30+ triệu,FPT,3-5 năm,Full-time,2024-09-01,9,2,2024,9,1,False,False,False,11.33172248208182,2,Other,High
-giáo viên âm nhạc,Đà Nẵng,15-20 triệu,FPT,3-5 năm,Part-time,2024-09-02,17,4,2024,9,2,False,False,False,39.94591236164757,2,Other,Medium-Low
-thủ kho,Đồng Nai,30+ triệu,FPT,>5 năm,Remote,2024-09-03,7,2,2024,9,3,False,False,False,36.94513822509553,3,Other,High
-lập trình viên mobile,Hà Nội,Thương lượng,VinGroup,1-2 năm,Remote,2024-09-06,21,4,2024,9,6,True,False,False,,1,IT,Negotiable
-quản trị rủi ro,Hà Nội,15-20 triệu,VinGroup,Không yêu cầu,Part-time,2024-09-06,15,4,2024,9,6,False,False,False,32.23329249367385,0,Other,Medium-Low
-logistics/xuất nhập khẩu,Đồng Nai,30+ triệu,VinGroup,1-2 năm,Remote,2024-09-07,24,3,2024,9,7,False,False,False,33.16204993358125,1,Other,High
-ngân hàng,TP. HCM,20-30 triệu,VinGroup,3-5 năm,Part-time,2024-09-08,9,2,2024,9,8,False,False,False,11.811162105593798,2,Other,Medium-High
-nhân viên hồ sơ,TP. HCM,15-20 triệu,Công ty A,1-2 năm,Full-time,2024-09-09,15,4,2024,9,9,False,False,False,22.176388503184427,1,Other,Medium-Low
-hành chính (level nhân viên),Bình Dương,Thương lượng,Công ty A,>5 năm,Remote,2024-09-10,28,5,2024,9,10,False,False,False,,3,Other,Negotiable
-giáo dục đào tạo nói chung,Đà Nẵng,15-20 triệu,VinGroup,>5 năm,Remote,2024-09-11,26,6,2024,9,11,False,False,False,10.895957516891754,3,Other,Medium-Low
-chuyên viên đào tạo,Đồng Nai,Thương lượng,Công ty A,3-5 năm,Full-time,2024-09-12,19,4,2024,9,12,False,False,False,,2,Other,Negotiable
-fullstack developer,Đà Nẵng,20-30 triệu,VinGroup,3-5 năm,Part-time,2024-09-12,19,2,2024,9,12,True,False,False,30.753711058099228,2,IT,Medium-High
-part-time/bán thời gian,TP. HCM,15-20 triệu,Viettel,1-2 năm,Part-time,2024-09-13,23,3,2024,9,13,False,False,False,16.400521328819025,1,Other,Medium-Low
-trợ giảng tiếng anh,Bình Dương,30+ triệu,FPT,3-5 năm,Full-time,2024-09-14,19,4,2024,9,14,False,False,False,26.349156554458965,2,Other,High
-giám đốc kinh doanh bảo hiểm,TP. HCM,30+ triệu,Viettel,Không yêu cầu,Part-time,2024-09-17,28,6,2024,9,17,False,False,True,21.011613920881466,0,Sales,High
-sales engineer,Đồng Nai,Thương lượng,FPT,3-5 năm,Full-time,2024-09-19,14,2,2024,9,19,False,False,True,,2,Sales,Negotiable
-trưởng phòng chăm sóc khách hàng,Đà Nẵng,30+ triệu,Viettel,3-5 năm,Full-time,2024-09-19,32,6,2024,9,19,False,False,False,37.605138598536946,2,Other,High
-quản lý cấp trung,Bình Dương,10-15 triệu,VinGroup,>5 năm,Part-time,2024-09-20,17,4,2024,9,20,False,False,False,32.767315588415435,3,Other,Low
-nhân viên quay/dựng video,Đồng Nai,20-30 triệu,Công ty A,>5 năm,Remote,2024-09-21,25,4,2024,9,21,False,False,False,26.79497938235287,3,Other,Medium-High
-lập trình viên react native,Hà Nội,Thương lượng,FPT,>5 năm,Part-time,2024-09-22,27,5,2024,9,22,True,False,False,,3,IT,Negotiable
-marketing,Đồng Nai,20-30 triệu,Công ty A,3-5 năm,Remote,2024-09-24,9,1,2024,9,24,False,True,False,13.42359804035436,2,Marketing,Medium-High
-nhân viên livestream,TP. HCM,20-30 triệu,VinGroup,Không yêu cầu,Full-time,2024-09-26,20,3,2024,9,26,False,False,False,18.364024816541615,0,Other,Medium-High
-nhân viên văn phòng,TP. HCM,15-20 triệu,Công ty B,Không yêu cầu,Remote,2024-09-27,19,4,2024,9,27,False,False,False,28.548632261102064,0,Other,Medium-Low
-lập trình viên ios,TP. HCM,30+ triệu,Viettel,1-2 năm,Part-time,2024-09-27,18,4,2024,9,27,True,False,False,29.063475122568438,1,IT,High
-giám sát dịch vụ,TP. HCM,Thương lượng,FPT,3-5 năm,Full-time,2024-09-30,16,4,2024,9,30,False,False,False,,2,Other,Negotiable
-tài trợ thương mại,Hà Nội,30+ triệu,Viettel,>5 năm,Remote,2024-10-01,18,4,2024,10,1,False,False,False,14.654106284319603,3,Other,High
-tester,Hà Nội,15-20 triệu,Công ty B,1-2 năm,Full-time,2024-10-02,6,1,2024,10,2,False,False,False,10.940866867157407,1,Other,Medium-Low
-kinh doanh nguồn vốn,Bình Dương,Thương lượng,FPT,Không yêu cầu,Remote,2024-10-04,20,4,2024,10,4,False,False,True,,0,Sales,Negotiable
-giáo viên toán,TP. HCM,15-20 triệu,FPT,Không yêu cầu,Remote,2024-10-04,14,3,2024,10,4,False,False,False,27.821741786356064,0,Other,Medium-Low
-giao dịch viên,Đồng Nai,Thương lượng,VinGroup,>5 năm,Part-time,2024-10-06,14,3,2024,10,6,False,False,False,,3,Other,Negotiable
-nhân viên lái xe,Đồng Nai,10-15 triệu,Viettel,>5 năm,Part-time,2024-10-08,16,4,2024,10,8,False,False,False,16.184652556197875,3,Other,Low
-marketing online,TP. HCM,30+ triệu,FPT,>5 năm,Part-time,2024-10-08,16,2,2024,10,8,False,True,False,31.692951861041156,3,Marketing,High
-kinh doanh nói chung,Đồng Nai,Thương lượng,Công ty A,Không yêu cầu,Full-time,2024-10-09,20,4,2024,10,9,False,False,True,,0,Sales,Negotiable
-digital marketing (level nhân viên),TP. HCM,15-20 triệu,Công ty B,Không yêu cầu,Part-time,2024-10-11,35,5,2024,10,11,True,True,False,17.554142725663674,0,IT,Medium-Low
-trưởng phòng kinh doanh,Bình Dương,30+ triệu,VinGroup,Không yêu cầu,Remote,2024-10-14,23,4,2024,10,14,False,False,True,35.14281032878126,0,Sales,High
-kế toán nội bộ,TP. HCM,Thương lượng,VinGroup,3-5 năm,Full-time,2024-10-14,14,4,2024,10,14,False,False,False,,2,Other,Negotiable
-nhân viên facebook ads,TP. HCM,20-30 triệu,Công ty B,1-2 năm,Remote,2024-10-14,22,4,2024,10,14,False,True,False,19.010882162432083,1,Marketing,Medium-High
-định chế tài chính,Hà Nội,Thương lượng,Công ty B,3-5 năm,Remote,2024-10-14,18,4,2024,10,14,False,False,False,,2,Other,Negotiable
-nhân viên kinh doanh bất động sản,Đồng Nai,Thương lượng,VinGroup,Không yêu cầu,Full-time,2024-10-18,33,7,2024,10,18,False,False,True,,0,Sales,Negotiable
-nhân viên kinh doanh thiết bị y tế,Bình Dương,Thương lượng,VinGroup,Không yêu cầu,Full-time,2024-10-20,34,8,2024,10,20,False,False,True,,0,Sales,Negotiable
-lập trình viên java,Đồng Nai,15-20 triệu,VinGroup,3-5 năm,Full-time,2024-10-21,19,4,2024,10,21,True,False,False,20.47239316844991,2,IT,Medium-Low
-trợ lý/thư ký,Đồng Nai,30+ triệu,VinGroup,3-5 năm,Remote,2024-10-21,13,3,2024,10,21,False,False,False,15.514190970119477,2,Other,High
-content writer,Hà Nội,30+ triệu,VinGroup,Không yêu cầu,Part-time,2024-10-22,14,2,2024,10,22,True,True,False,39.18012106586617,0,IT,High
-giám đốc khối nguồn vốn và thị trường,Đồng Nai,30+ triệu,VinGroup,>5 năm,Full-time,2024-10-22,37,8,2024,10,22,False,False,False,12.380414559269576,3,Other,High
-lập trình back-end,Đà Nẵng,20-30 triệu,Công ty B,>5 năm,Part-time,2024-10-23,18,3,2024,10,23,True,False,False,39.61593420171066,3,IT,Medium-High
-giám đốc kinh doanh,TP. HCM,20-30 triệu,FPT,>5 năm,Full-time,2024-10-24,19,4,2024,10,24,False,False,True,13.685745124227452,3,Sales,Medium-High
-lập trình viên .net,Đồng Nai,Thương lượng,FPT,1-2 năm,Part-time,2024-10-24,19,4,2024,10,24,True,False,False,,1,IT,Negotiable
-lập trình viên/developer,Đồng Nai,20-30 triệu,VinGroup,1-2 năm,Full-time,2024-10-26,24,3,2024,10,26,True,False,False,26.58325018598652,1,IT,Medium-High
-tiếng trung,Bình Dương,10-15 triệu,Viettel,Không yêu cầu,Remote,2024-10-27,11,2,2024,10,27,False,False,False,38.49639411426932,0,Other,Low
-thiết kế đồ hoạ/designer,Đồng Nai,Thương lượng,Viettel,3-5 năm,Full-time,2024-10-31,24,4,2024,10,31,False,False,False,,2,Other,Negotiable
-giám đốc dự án,Đồng Nai,30+ triệu,FPT,Không yêu cầu,Remote,2024-11-04,14,4,2024,11,4,False,False,False,15.852064081003435,0,Other,High
-nhân viên triển khai phần mềm,TP. HCM,30+ triệu,Công ty B,1-2 năm,Part-time,2024-11-05,29,6,2024,11,5,True,False,False,36.43492843996862,1,IT,High
-thực tập sinh marketing,TP. HCM,30+ triệu,Công ty A,Không yêu cầu,Part-time,2024-11-06,23,4,2024,11,6,False,True,False,23.422776173597672,0,Marketing,High
-trưởng nhóm kinh doanh,TP. HCM,Thương lượng,Công ty B,Không yêu cầu,Part-time,2024-11-07,22,4,2024,11,7,False,False,True,,0,Sales,Negotiable
-nhân viên quản lý rủi ro,Hà Nội,30+ triệu,FPT,>5 năm,Full-time,2024-11-07,24,6,2024,11,7,False,False,False,16.848962255309793,3,Other,High
-giáo viên tin học,Đồng Nai,20-30 triệu,FPT,3-5 năm,Full-time,2024-11-08,17,4,2024,11,8,False,False,False,29.6721903822651,2,Other,Medium-High
-thực tập sinh tester,Bình Dương,10-15 triệu,VinGroup,>5 năm,Remote,2024-11-11,20,4,2024,11,11,False,False,False,14.893003445560694,3,Other,Low
-giáo viên mĩ thuật,Đà Nẵng,10-15 triệu,VinGroup,Không yêu cầu,Part-time,2024-11-12,18,4,2024,11,12,False,False,False,29.07688977097952,0,Other,Low
-thực tập sinh,Hà Nội,20-30 triệu,VinGroup,3-5 năm,Part-time,2024-11-14,13,3,2024,11,14,False,False,False,20.081394229994103,2,Other,Medium-High
-nhân viên marketing,Đà Nẵng,15-20 triệu,VinGroup,3-5 năm,Remote,2024-11-16,19,3,2024,11,16,False,True,False,38.72647497030175,2,Marketing,Medium-Low
-trade marketing,Hà Nội,15-20 triệu,FPT,>5 năm,Part-time,2024-11-16,15,2,2024,11,16,False,True,False,15.580372255717876,3,Marketing,Medium-Low
-ui/ux designer,Hà Nội,Thương lượng,Công ty A,1-2 năm,Part-time,2024-11-20,14,2,2024,11,20,False,False,False,,1,Other,Negotiable
-giáo viên tiếng trung,TP. HCM,10-15 triệu,VinGroup,1-2 năm,Remote,2024-11-20,21,4,2024,11,20,False,False,False,33.033286195439146,1,Other,Low
-bim,Đồng Nai,Thương lượng,VinGroup,1-2 năm,Remote,2024-11-21,3,1,2024,11,21,False,False,False,,1,Other,Negotiable
-tiktok,Bình Dương,10-15 triệu,Công ty B,1-2 năm,Part-time,2024-11-25,6,1,2024,11,25,False,False,False,30.10133480849421,1,Other,Low
-video editor,Đồng Nai,10-15 triệu,Công ty A,3-5 năm,Remote,2024-11-28,12,2,2024,11,28,True,False,False,35.90446841868055,2,IT,Low
-chuyên viên xử lý nợ,Bình Dương,Thương lượng,Viettel,>5 năm,Part-time,2024-11-30,20,5,2024,11,30,False,False,False,,3,Other,Negotiable
-biên tập viên,TP. HCM,10-15 triệu,VinGroup,1-2 năm,Full-time,2024-12-02,13,3,2024,12,2,False,False,False,10.794799079156057,1,Other,Low
-asp.net,Đồng Nai,15-20 triệu,VinGroup,3-5 năm,Part-time,2024-12-02,7,1,2024,12,2,False,False,False,19.980679672234,2,Other,Medium-Low
-thiết kế website,Đồng Nai,30+ triệu,VinGroup,>5 năm,Part-time,2024-12-04,16,3,2024,12,4,True,False,False,32.45931416101023,3,IT,High
-data scientist,TP. HCM,10-15 triệu,FPT,1-2 năm,Remote,2024-12-06,14,2,2024,12,6,True,False,False,38.82702830311085,1,IT,Low
-đại diện kinh doanh,TP. HCM,10-15 triệu,Viettel,Không yêu cầu,Part-time,2024-12-07,19,4,2024,12,7,False,False,True,31.753796431836665,0,Sales,Low
-quản lý cửa hàng/cửa hàng trưởng,Đồng Nai,30+ triệu,Viettel,3-5 năm,Remote,2024-12-08,32,6,2024,12,8,False,False,False,38.28076041857017,2,Other,High
-blockchain developer,Đà Nẵng,15-20 triệu,Công ty B,1-2 năm,Part-time,2024-12-09,20,2,2024,12,9,True,False,False,20.36883801008652,1,IT,Medium-Low
-hành chính nhân sự,Hà Nội,Thương lượng,VinGroup,1-2 năm,Part-time,2024-12-10,18,4,2024,12,10,False,False,False,,1,Other,Negotiable
-giáo viên tiếng hàn,Hà Nội,15-20 triệu,FPT,1-2 năm,Full-time,2024-12-13,19,4,2024,12,13,False,False,False,12.385438845304893,1,Other,Medium-Low
-giám sát quản lý vận hành,Hà Nội,10-15 triệu,VinGroup,Không yêu cầu,Remote,2024-12-16,25,6,2024,12,16,False,False,False,18.82252758579645,0,Other,Low
-kho vận,Bình Dương,15-20 triệu,Công ty B,>5 năm,Full-time,2024-12-17,7,2,2024,12,17,False,False,False,24.790430825862977,3,Other,Medium-Low
-biên phiên dịch tiếng anh,Đồng Nai,Thương lượng,FPT,1-2 năm,Remote,2024-12-17,25,5,2024,12,17,False,False,False,,1,Other,Negotiable
-nhân viên quản lý lớp học,Đồng Nai,20-30 triệu,FPT,3-5 năm,Remote,2024-12-23,25,6,2024,12,23,False,False,False,13.80442015352397,2,Other,Medium-High
-sales admin/sales support,Đồng Nai,Thương lượng,FPT,3-5 năm,Part-time,2024-12-25,25,3,2024,12,25,False,False,True,,2,Sales,Negotiable
-truyền thông nội bộ,TP. HCM,Thương lượng,VinGroup,3-5 năm,Remote,2024-12-26,19,4,2024,12,26,False,False,False,,2,Other,Negotiable
-giám đốc khối khách hàng doanh nghiệp,Đà Nẵng,10-15 triệu,Công ty B,3-5 năm,Remote,2024-12-26,37,7,2024,12,26,False,False,False,23.431877197108555,2,Other,Low
-nhân viên seo/seo executive,Đà Nẵng,10-15 triệu,Công ty A,Không yêu cầu,Remote,2024-12-26,27,4,2024,12,26,False,True,False,24.720020316881474,0,Marketing,Low
-lập trình viên nodejs,Bình Dương,15-20 triệu,Công ty B,3-5 năm,Part-time,2024-12-27,21,4,2024,12,27,True,False,False,35.90959033804887,2,IT,Medium-Low
-nhân viên tư vấn tài chính,Đồng Nai,15-20 triệu,Viettel,>5 năm,Full-time,2024-12-28,26,6,2024,12,28,False,False,False,33.62581752556174,3,Other,Medium-Low
-social content,TP. HCM,15-20 triệu,Công ty A,Không yêu cầu,Remote,2024-12-29,14,2,2024,12,29,False,True,False,26.62404626155756,0,Marketing,Medium-Low
+job_title,company,location,salary,experience,job_type,post_date,year,month,is_it_job,is_marketing_job,is_sales_job,category,salary_numeric,experience_level
+Kinh doanh B2B,BIDV,Đà Nẵng,30+ triệu,1-2 năm,Part-time,2024-05-29,2024,5,False,False,True,Sales,30.878673200700206,1
+Account Manager,VinGroup,TP. HCM,30+ triệu,1-2 năm,Part-time,2024-06-05,2024,6,False,False,True,Sales,35.54889884860903,1
+Data Scientist,Techcombank,TP. HCM,20-30 triệu,3-5 năm,Part-time,2024-02-02,2024,2,True,False,False,IT,26.937444980814902,2
+Tuyển dụng,Techcombank,Hà Nội,30+ triệu,>5 năm,Part-time,2024-06-06,2024,6,False,False,False,Other,40.70625091587081,3
+Business Development,VNG,Đồng Nai,10-15 triệu,3-5 năm,Part-time,2024-12-31,2024,12,False,False,True,Sales,11.665158686710944,2
+Google Ads,FPT,Hà Nội,10-15 triệu,1-2 năm,Remote,2024-09-12,2024,9,False,True,False,Marketing,13.071833118896308,1
+Key Account,FPT,Đà Nẵng,15-20 triệu,Không yêu cầu,Remote,2024-12-22,2024,12,False,False,True,Sales,17.978870944035375,0
+HR Manager,VPBank,Đồng Nai,30+ triệu,>5 năm,Remote,2024-10-22,2024,10,False,False,False,Other,37.945798621516595,3
+Sales Manager,BIDV,Đà Nẵng,15-20 triệu,>5 năm,Full-time,2024-12-05,2024,12,False,False,True,Sales,15.418336650237999,3
+Lập trình viên Java,BIDV,Đà Nẵng,20-30 triệu,Không yêu cầu,Full-time,2024-08-09,2024,8,True,False,False,IT,25.64981840696413,0
+Kế toán trưởng,VinGroup,Đồng Nai,10-15 triệu,3-5 năm,Remote,2024-01-02,2024,1,False,False,False,Other,10.224864589531629,2
+Giảng viên IT,FPT,Đà Nẵng,15-20 triệu,3-5 năm,Part-time,2024-04-24,2024,4,True,False,False,IT,15.990580351095865,2
+SEO Specialist,VinGroup,TP. HCM,20-30 triệu,>5 năm,Remote,2024-04-15,2024,4,False,True,False,Marketing,26.6342348055386,3
+Tuyển dụng,VinGroup,TP. HCM,15-20 triệu,Không yêu cầu,Part-time,2024-02-19,2024,2,False,False,False,Other,17.481840567580864,0
+Fullstack Developer,VNG,TP. HCM,15-20 triệu,>5 năm,Full-time,2024-11-17,2024,11,True,False,False,IT,17.629251352422,3
+Lập trình viên Java,VNG,Đà Nẵng,10-15 triệu,>5 năm,Part-time,2024-06-17,2024,6,True,False,False,IT,14.11509646776495,3
+Content Marketing,Techcombank,TP. HCM,20-30 triệu,1-2 năm,Remote,2024-08-30,2024,8,False,True,False,Marketing,27.10936859962179,1
+Kinh doanh B2B,MBBank,Đồng Nai,15-20 triệu,3-5 năm,Part-time,2024-05-01,2024,5,False,False,True,Sales,15.4969164525622,2
+Social Media,FPT,Đà Nẵng,20-30 triệu,1-2 năm,Remote,2024-11-25,2024,11,False,True,False,Marketing,25.1357488784259,1
+Business Development,VNG,Đà Nẵng,20-30 triệu,>5 năm,Part-time,2024-06-30,2024,6,False,False,True,Sales,29.803555601656647,3
+Tuyển dụng,MBBank,TP. HCM,30+ triệu,>5 năm,Remote,2024-07-21,2024,7,False,False,False,Other,33.39144499542723,3
+Key Account,FPT,Hà Nội,20-30 triệu,1-2 năm,Full-time,2024-04-24,2024,4,False,False,True,Sales,29.0039214978344,1
+Business Development,VinGroup,Bình Dương,15-20 triệu,1-2 năm,Full-time,2024-07-02,2024,7,False,False,True,Sales,15.349182190055085,1
+Data Scientist,VinGroup,TP. HCM,30+ triệu,Không yêu cầu,Remote,2024-02-09,2024,2,True,False,False,IT,42.45775516168844,0
+Account Manager,MBBank,Đà Nẵng,10-15 triệu,3-5 năm,Full-time,2024-11-02,2024,11,False,False,True,Sales,10.906506253640131,2
+Fullstack Developer,VNG,Hà Nội,15-20 triệu,Không yêu cầu,Part-time,2024-07-28,2024,7,True,False,False,IT,19.584812908680778,0
+Content Marketing,Viettel,Hà Nội,20-30 triệu,Không yêu cầu,Full-time,2024-07-28,2024,7,False,True,False,Marketing,28.729682201661483,0
+Fullstack Developer,MBBank,TP. HCM,30+ triệu,Không yêu cầu,Full-time,2024-06-22,2024,6,True,False,False,IT,43.1237749182922,0
+AI Engineer,VNG,Đà Nẵng,15-20 triệu,1-2 năm,Full-time,2024-12-02,2024,12,True,False,False,IT,18.368991005126777,1
+Key Account,FPT,Hà Nội,15-20 triệu,Không yêu cầu,Remote,2024-02-15,2024,2,False,False,True,Sales,15.581453191630688,0
+Kinh doanh B2B,VinGroup,Đà Nẵng,10-15 triệu,Không yêu cầu,Part-time,2024-12-08,2024,12,False,False,True,Sales,11.037270853846655,0
+Fullstack Developer,VNG,Đà Nẵng,10-15 triệu,3-5 năm,Remote,2024-01-13,2024,1,True,False,False,IT,11.47113653740069,2
+Fullstack Developer,VNG,Hà Nội,30+ triệu,>5 năm,Part-time,2024-12-23,2024,12,True,False,False,IT,39.02618043746931,3
+HR Manager,VPBank,TP. HCM,20-30 triệu,1-2 năm,Remote,2024-07-23,2024,7,False,False,False,Other,21.578099499544734,1
+SEO Specialist,BIDV,Hà Nội,20-30 triệu,Không yêu cầu,Remote,2024-08-06,2024,8,False,True,False,Marketing,29.62981927083188,0
+Data Scientist,VinGroup,Đồng Nai,30+ triệu,3-5 năm,Full-time,2024-02-19,2024,2,True,False,False,IT,41.63435494365285,2
+Business Development,VNG,Đồng Nai,15-20 triệu,>5 năm,Full-time,2024-07-25,2024,7,False,False,True,Sales,16.886928947509162,3
+Content Marketing,Viettel,Hà Nội,30+ triệu,3-5 năm,Full-time,2024-11-07,2024,11,False,True,False,Marketing,40.69753867531904,2
+Data Scientist,VNG,Đà Nẵng,10-15 triệu,1-2 năm,Full-time,2024-06-10,2024,6,True,False,False,IT,14.289989403924123,1
+Facebook Ads,FPT,Đồng Nai,30+ triệu,1-2 năm,Full-time,2024-12-25,2024,12,False,True,False,Marketing,30.27690155991248,1
+Giảng viên IT,VNG,Hà Nội,15-20 triệu,>5 năm,Remote,2024-02-29,2024,2,True,False,False,IT,17.09228690783003,3
+Giảng viên IT,BIDV,Bình Dương,30+ triệu,Không yêu cầu,Full-time,2024-06-24,2024,6,True,False,False,IT,31.491772795372015,0
+Content Marketing,VNG,Hà Nội,10-15 triệu,1-2 năm,Part-time,2024-03-29,2024,3,False,True,False,Marketing,11.721678416777975,1
+Kinh doanh B2B,Techcombank,Bình Dương,30+ triệu,3-5 năm,Remote,2024-10-30,2024,10,False,False,True,Sales,42.85376112993127,2
+Kế toán trưởng,VPBank,Đồng Nai,20-30 triệu,3-5 năm,Part-time,2024-07-14,2024,7,False,False,False,Other,22.368160394863146,2
+Business Development,BIDV,Đà Nẵng,30+ triệu,3-5 năm,Remote,2024-01-06,2024,1,False,False,True,Sales,39.16186226510403,2
+Data Scientist,Techcombank,Đà Nẵng,20-30 triệu,3-5 năm,Remote,2024-10-23,2024,10,True,False,False,IT,22.21544933375732,2
+AI Engineer,BIDV,Đồng Nai,20-30 triệu,3-5 năm,Full-time,2024-02-18,2024,2,True,False,False,IT,24.688589603967635,2
+Google Ads,MBBank,TP. HCM,20-30 triệu,3-5 năm,Remote,2024-04-15,2024,4,False,True,False,Marketing,29.305325235227,2
+AI Engineer,VNG,Đồng Nai,10-15 triệu,Không yêu cầu,Remote,2024-09-01,2024,9,True,False,False,IT,13.369560929636274,0
+Sales Manager,MBBank,Hà Nội,10-15 triệu,1-2 năm,Remote,2024-02-02,2024,2,False,False,True,Sales,14.060867115656395,1
+Google Ads,BIDV,Đà Nẵng,10-15 triệu,1-2 năm,Part-time,2024-03-21,2024,3,False,True,False,Marketing,14.926475767560005,1
+Lập trình viên Java,VPBank,Đà Nẵng,30+ triệu,1-2 năm,Remote,2024-08-14,2024,8,True,False,False,IT,44.974267557514246,1
+Data Scientist,VPBank,Đồng Nai,15-20 triệu,>5 năm,Remote,2024-08-10,2024,8,True,False,False,IT,18.655672900627188,3
+Kế toán trưởng,Techcombank,TP. HCM,30+ triệu,3-5 năm,Remote,2024-09-29,2024,9,False,False,False,Other,37.43525277584298,2
+UI/UX Designer,BIDV,Hà Nội,10-15 triệu,3-5 năm,Part-time,2024-03-28,2024,3,False,False,False,Other,11.852160872709888,2
+Google Ads,VPBank,Bình Dương,10-15 triệu,>5 năm,Remote,2024-08-11,2024,8,False,True,False,Marketing,10.05860046379611,3
+Facebook Ads,VinGroup,Bình Dương,30+ triệu,1-2 năm,Part-time,2024-01-13,2024,1,False,True,False,Marketing,43.426063343389174,1
+Giảng viên IT,VPBank,TP. HCM,15-20 triệu,>5 năm,Remote,2024-03-22,2024,3,True,False,False,IT,16.899687143271542,3
+Kế toán trưởng,Techcombank,Đồng Nai,20-30 triệu,>5 năm,Part-time,2024-05-19,2024,5,False,False,False,Other,27.033660153074344,3
+UI/UX Designer,VinGroup,Đồng Nai,10-15 triệu,Không yêu cầu,Remote,2024-10-14,2024,10,False,False,False,Other,11.505531637853279,0
+AI Engineer,VPBank,Đà Nẵng,10-15 triệu,1-2 năm,Remote,2024-11-29,2024,11,True,False,False,IT,11.986507941159866,1
+Account Manager,VPBank,Đồng Nai,10-15 triệu,3-5 năm,Part-time,2024-10-19,2024,10,False,False,True,Sales,14.791120642687718,2
+Lập trình viên Java,VNG,TP. HCM,15-20 triệu,3-5 năm,Part-time,2024-06-23,2024,6,True,False,False,IT,16.636320453665544,2
+Social Media,BIDV,Hà Nội,10-15 triệu,3-5 năm,Remote,2024-10-25,2024,10,False,True,False,Marketing,13.737084382329936,2
+Tuyển dụng,Techcombank,Đồng Nai,30+ triệu,>5 năm,Part-time,2024-11-29,2024,11,False,False,False,Other,35.5041596210948,3
+Giảng viên IT,MBBank,TP. HCM,10-15 triệu,>5 năm,Part-time,2024-08-07,2024,8,True,False,False,IT,12.873681949661973,3
+Content Marketing,FPT,Bình Dương,30+ triệu,1-2 năm,Part-time,2024-04-12,2024,4,False,True,False,Marketing,42.07991444845761,1
+Tuyển dụng,MBBank,Bình Dương,15-20 triệu,Không yêu cầu,Remote,2024-12-15,2024,12,False,False,False,Other,17.18698122345011,0
+Facebook Ads,VNG,Hà Nội,10-15 triệu,Không yêu cầu,Remote,2024-02-01,2024,2,False,True,False,Marketing,14.252105161433715,0
+HR Manager,Techcombank,Đà Nẵng,15-20 triệu,Không yêu cầu,Part-time,2024-07-12,2024,7,False,False,False,Other,18.33639687392848,0
+AI Engineer,Viettel,TP. HCM,20-30 triệu,1-2 năm,Part-time,2024-05-26,2024,5,True,False,False,IT,29.268911760091605,1
+UI/UX Designer,VPBank,Hà Nội,20-30 triệu,1-2 năm,Full-time,2024-12-15,2024,12,False,False,False,Other,25.024359675428222,1
+AI Engineer,Techcombank,Bình Dương,30+ triệu,Không yêu cầu,Part-time,2024-10-25,2024,10,True,False,False,IT,31.798397430997355,0
+Content Marketing,VPBank,Hà Nội,10-15 triệu,1-2 năm,Part-time,2024-05-13,2024,5,False,True,False,Marketing,10.289731172264663,1
+HR Manager,Viettel,TP. HCM,15-20 triệu,3-5 năm,Full-time,2024-09-04,2024,9,False,False,False,Other,19.576573004034035,2
+DevOps Engineer,VinGroup,Đà Nẵng,15-20 triệu,>5 năm,Remote,2024-05-16,2024,5,True,False,False,IT,15.843361126839456,3
+Data Scientist,FPT,Hà Nội,20-30 triệu,>5 năm,Remote,2024-07-09,2024,7,True,False,False,IT,20.850175383889088,3
+Fullstack Developer,Viettel,Bình Dương,10-15 triệu,>5 năm,Remote,2024-03-31,2024,3,True,False,False,IT,14.853161409231094,3
+Kế toán trưởng,VinGroup,Đồng Nai,10-15 triệu,>5 năm,Full-time,2024-06-29,2024,6,False,False,False,Other,11.410992659821783,3
+SEO Specialist,VNG,Đồng Nai,20-30 triệu,3-5 năm,Remote,2024-12-04,2024,12,False,True,False,Marketing,21.313895942447413,2
+SEO Specialist,Techcombank,Bình Dương,20-30 triệu,Không yêu cầu,Remote,2024-09-09,2024,9,False,True,False,Marketing,20.344635588046806,0
+Account Manager,MBBank,TP. HCM,20-30 triệu,Không yêu cầu,Remote,2024-01-29,2024,1,False,False,True,Sales,25.00906811128834,0
+HR Manager,VPBank,TP. HCM,30+ triệu,3-5 năm,Full-time,2024-07-29,2024,7,False,False,False,Other,37.39979725796188,2
+Fullstack Developer,VNG,Đà Nẵng,20-30 triệu,3-5 năm,Remote,2024-01-29,2024,1,True,False,False,IT,26.672736091954746,2
+UI/UX Designer,MBBank,TP. HCM,10-15 triệu,Không yêu cầu,Part-time,2024-10-03,2024,10,False,False,False,Other,12.904016686859723,0
+Content Marketing,MBBank,TP. HCM,10-15 triệu,>5 năm,Full-time,2024-02-15,2024,2,False,True,False,Marketing,11.307725570445097,3
+Facebook Ads,FPT,Bình Dương,30+ triệu,Không yêu cầu,Part-time,2024-04-25,2024,4,False,True,False,Marketing,40.76569612706117,0
+Account Manager,VNG,TP. HCM,30+ triệu,>5 năm,Remote,2024-06-01,2024,6,False,False,True,Sales,33.168249011528516,3
+Lập trình viên Java,BIDV,Hà Nội,30+ triệu,Không yêu cầu,Full-time,2024-11-14,2024,11,True,False,False,IT,40.754939005967096,0
+Social Media,Viettel,Đà Nẵng,20-30 triệu,>5 năm,Part-time,2024-02-25,2024,2,False,True,False,Marketing,20.226404605325943,3
+Kế toán trưởng,FPT,Đà Nẵng,30+ triệu,3-5 năm,Part-time,2024-09-11,2024,9,False,False,False,Other,37.1827396613005,2
+Business Development,Viettel,Bình Dương,20-30 triệu,Không yêu cầu,Remote,2024-03-17,2024,3,False,False,True,Sales,27.807274057933242,0
+Fullstack Developer,Viettel,TP. HCM,15-20 triệu,Không yêu cầu,Remote,2024-06-19,2024,6,True,False,False,IT,15.301555366912577,0
+AI Engineer,BIDV,Bình Dương,15-20 triệu,Không yêu cầu,Part-time,2024-11-16,2024,11,True,False,False,IT,17.684343722986956,0
+Google Ads,Techcombank,TP. HCM,20-30 triệu,Không yêu cầu,Remote,2024-06-12,2024,6,False,True,False,Marketing,21.045124814560996,0
+Social Media,VNG,Đà Nẵng,30+ triệu,1-2 năm,Remote,2024-12-13,2024,12,False,True,False,Marketing,39.62923195564602,1
+Key Account,VNG,Đà Nẵng,10-15 triệu,1-2 năm,Full-time,2024-12-15,2024,12,False,False,True,Sales,13.828602393375231,1
+UI/UX Designer,VNG,Đà Nẵng,30+ triệu,>5 năm,Full-time,2024-12-27,2024,12,False,False,False,Other,41.82892828265644,3
+Google Ads,VPBank,Bình Dương,10-15 triệu,Không yêu cầu,Part-time,2024-01-17,2024,1,False,True,False,Marketing,14.536867457357566,0
+Fullstack Developer,Viettel,TP. HCM,15-20 triệu,3-5 năm,Full-time,2024-12-10,2024,12,True,False,False,IT,15.381899683332772,2
+Fullstack Developer,FPT,Bình Dương,30+ triệu,1-2 năm,Full-time,2024-03-23,2024,3,True,False,False,IT,37.48086494945087,1
+AI Engineer,VNG,Đồng Nai,20-30 triệu,1-2 năm,Full-time,2024-03-20,2024,3,True,False,False,IT,22.869689701081896,1
+Tuyển dụng,VinGroup,Đà Nẵng,10-15 triệu,Không yêu cầu,Part-time,2024-03-01,2024,3,False,False,False,Other,10.633313432628293,0
+Kinh doanh B2B,MBBank,Đồng Nai,15-20 triệu,Không yêu cầu,Part-time,2024-12-29,2024,12,False,False,True,Sales,18.769126500213034,0
+Tuyển dụng,Viettel,TP. HCM,15-20 triệu,>5 năm,Part-time,2024-04-28,2024,4,False,False,False,Other,16.20983013187402,3
+AI Engineer,BIDV,Đồng Nai,10-15 triệu,>5 năm,Remote,2024-11-02,2024,11,True,False,False,IT,10.681112033427363,3
+Data Scientist,VNG,Hà Nội,10-15 triệu,Không yêu cầu,Full-time,2024-06-16,2024,6,True,False,False,IT,12.472218722044161,0
+Giảng viên IT,VNG,Hà Nội,10-15 triệu,>5 năm,Full-time,2024-10-03,2024,10,True,False,False,IT,12.535498713122875,3
+Fullstack Developer,FPT,Đà Nẵng,10-15 triệu,>5 năm,Remote,2024-05-28,2024,5,True,False,False,IT,10.567247120596685,3
+Facebook Ads,FPT,Đồng Nai,30+ triệu,Không yêu cầu,Full-time,2024-07-11,2024,7,False,True,False,Marketing,41.44395580896445,0
+DevOps Engineer,VNG,Đà Nẵng,10-15 triệu,>5 năm,Full-time,2024-08-25,2024,8,True,False,False,IT,13.978824606498469,3
+Content Marketing,MBBank,Đà Nẵng,20-30 triệu,Không yêu cầu,Part-time,2024-09-06,2024,9,False,True,False,Marketing,21.408299062076694,0
+Business Development,BIDV,Hà Nội,15-20 triệu,3-5 năm,Part-time,2024-05-25,2024,5,False,False,True,Sales,17.415002724523063,2
+Giảng viên IT,VNG,Bình Dương,10-15 triệu,Không yêu cầu,Full-time,2024-03-12,2024,3,True,False,False,IT,13.103264322366453,0
+Giảng viên IT,Techcombank,Đồng Nai,15-20 triệu,>5 năm,Part-time,2024-07-09,2024,7,True,False,False,IT,18.80839061432991,3
+Social Media,Viettel,TP. HCM,15-20 triệu,1-2 năm,Part-time,2024-10-23,2024,10,False,True,False,Marketing,17.7748464953525,1
+DevOps Engineer,VPBank,Đồng Nai,10-15 triệu,3-5 năm,Full-time,2024-08-06,2024,8,True,False,False,IT,12.139057909450049,2
+Lập trình viên Java,FPT,Hà Nội,30+ triệu,1-2 năm,Remote,2024-11-30,2024,11,True,False,False,IT,36.25686072367953,1
+DevOps Engineer,BIDV,TP. HCM,20-30 triệu,3-5 năm,Part-time,2024-09-25,2024,9,True,False,False,IT,20.5724016393687,2
+Lập trình viên Java,VinGroup,TP. HCM,10-15 triệu,1-2 năm,Part-time,2024-09-22,2024,9,True,False,False,IT,10.449119547122757,1
+Account Manager,VNG,Đà Nẵng,30+ triệu,3-5 năm,Full-time,2024-07-24,2024,7,False,False,True,Sales,35.02788454747968,2
+Kế toán trưởng,FPT,Đà Nẵng,15-20 triệu,1-2 năm,Full-time,2024-01-08,2024,1,False,False,False,Other,19.698635754781332,1
+Business Development,VinGroup,Bình Dương,30+ triệu,3-5 năm,Full-time,2024-01-11,2024,1,False,False,True,Sales,30.08996530155219,2
+Fullstack Developer,VPBank,Đồng Nai,30+ triệu,Không yêu cầu,Remote,2024-07-18,2024,7,True,False,False,IT,38.174678540851346,0
+AI Engineer,Viettel,Đà Nẵng,10-15 triệu,Không yêu cầu,Full-time,2024-08-25,2024,8,True,False,False,IT,12.467353440926571,0
+Social Media,Viettel,Hà Nội,30+ triệu,1-2 năm,Part-time,2024-02-19,2024,2,False,True,False,Marketing,34.15297684514878,1
+Key Account,MBBank,Đà Nẵng,10-15 triệu,Không yêu cầu,Remote,2024-12-30,2024,12,False,False,True,Sales,12.504203719595488,0
+Content Marketing,Viettel,TP. HCM,30+ triệu,3-5 năm,Full-time,2024-08-06,2024,8,False,True,False,Marketing,35.080149162723856,2
+Facebook Ads,FPT,Đà Nẵng,20-30 triệu,>5 năm,Remote,2024-11-11,2024,11,False,True,False,Marketing,27.68259624645825,3
+Data Scientist,VPBank,Bình Dương,20-30 triệu,>5 năm,Full-time,2024-09-23,2024,9,True,False,False,IT,20.518057441462307,3
+Facebook Ads,FPT,TP. HCM,10-15 triệu,3-5 năm,Remote,2024-03-17,2024,3,False,True,False,Marketing,12.872289708054307,2
+Facebook Ads,VPBank,Hà Nội,10-15 triệu,>5 năm,Part-time,2024-09-17,2024,9,False,True,False,Marketing,14.781781290283808,3
+Lập trình viên Java,VinGroup,Đà Nẵng,10-15 triệu,3-5 năm,Remote,2024-09-13,2024,9,True,False,False,IT,14.054258747034652,2
+Fullstack Developer,VPBank,Đồng Nai,15-20 triệu,Không yêu cầu,Part-time,2024-02-08,2024,2,True,False,False,IT,18.76748295048354,0
+HR Manager,Viettel,TP. HCM,10-15 triệu,1-2 năm,Part-time,2024-05-16,2024,5,False,False,False,Other,11.024388495894442,1
+Kế toán trưởng,VPBank,Bình Dương,10-15 triệu,Không yêu cầu,Part-time,2024-07-01,2024,7,False,False,False,Other,14.654537772991663,0
+Lập trình viên Java,Techcombank,Đồng Nai,30+ triệu,1-2 năm,Part-time,2024-05-05,2024,5,True,False,False,IT,42.59922233063791,1
+Google Ads,VNG,Bình Dương,20-30 triệu,Không yêu cầu,Remote,2024-10-06,2024,10,False,True,False,Marketing,25.908006825801138,0
+Tuyển dụng,Viettel,Bình Dương,15-20 triệu,Không yêu cầu,Part-time,2024-01-12,2024,1,False,False,False,Other,17.740901579399818,0
+Giảng viên IT,BIDV,Đà Nẵng,30+ triệu,>5 năm,Full-time,2024-07-01,2024,7,True,False,False,IT,35.45233540695156,3
+AI Engineer,VNG,Hà Nội,15-20 triệu,Không yêu cầu,Remote,2024-02-10,2024,2,True,False,False,IT,16.13712346503278,0
+SEO Specialist,MBBank,Hà Nội,15-20 triệu,1-2 năm,Remote,2024-02-21,2024,2,False,True,False,Marketing,18.45712606543668,1
+Data Scientist,Techcombank,Hà Nội,10-15 triệu,3-5 năm,Full-time,2024-03-20,2024,3,True,False,False,IT,10.453023023557193,2
+Kế toán trưởng,VinGroup,Đồng Nai,10-15 triệu,>5 năm,Full-time,2024-01-30,2024,1,False,False,False,Other,14.559760750642583,3
+Giảng viên IT,VNG,Đồng Nai,20-30 triệu,3-5 năm,Part-time,2024-10-11,2024,10,True,False,False,IT,22.56101295289435,2
+Data Scientist,MBBank,TP. HCM,20-30 triệu,>5 năm,Part-time,2024-06-30,2024,6,True,False,False,IT,26.076632538498068,3
+Social Media,VNG,Bình Dương,15-20 triệu,1-2 năm,Remote,2024-12-13,2024,12,False,True,False,Marketing,15.24543403781549,1
+Google Ads,Techcombank,Đà Nẵng,30+ triệu,1-2 năm,Part-time,2024-02-07,2024,2,False,True,False,Marketing,34.73725658238344,1
+Content Marketing,VNG,Đồng Nai,20-30 triệu,1-2 năm,Full-time,2024-01-27,2024,1,False,True,False,Marketing,29.259054923893643,1
+Giảng viên IT,Viettel,Hà Nội,20-30 triệu,1-2 năm,Remote,2024-10-04,2024,10,True,False,False,IT,25.03137548595807,1
+Tuyển dụng,FPT,Đà Nẵng,20-30 triệu,1-2 năm,Remote,2024-12-03,2024,12,False,False,False,Other,27.576664274620786,1
+Account Manager,FPT,Hà Nội,20-30 triệu,1-2 năm,Full-time,2024-03-30,2024,3,False,False,True,Sales,20.58087496327676,1
+Account Manager,VNG,Bình Dương,10-15 triệu,Không yêu cầu,Remote,2024-01-04,2024,1,False,False,True,Sales,13.096909629629273,0
+Facebook Ads,VNG,TP. HCM,15-20 triệu,Không yêu cầu,Remote,2024-07-30,2024,7,False,True,False,Marketing,18.435586844102076,0
+Giảng viên IT,BIDV,Đà Nẵng,20-30 triệu,1-2 năm,Part-time,2024-08-30,2024,8,True,False,False,IT,27.360335644124717,1
+Giảng viên IT,Viettel,Đồng Nai,30+ triệu,>5 năm,Part-time,2024-02-20,2024,2,True,False,False,IT,33.63976534588215,3
+Fullstack Developer,Techcombank,Hà Nội,10-15 triệu,Không yêu cầu,Part-time,2024-04-08,2024,4,True,False,False,IT,11.192698015171704,0
+Fullstack Developer,BIDV,Hà Nội,20-30 triệu,Không yêu cầu,Part-time,2024-01-22,2024,1,True,False,False,IT,21.87783708283819,0
+Fullstack Developer,MBBank,Hà Nội,30+ triệu,3-5 năm,Part-time,2024-01-04,2024,1,True,False,False,IT,40.1047811636025,2
+AI Engineer,BIDV,TP. HCM,30+ triệu,1-2 năm,Remote,2024-09-27,2024,9,True,False,False,IT,38.52824510904361,1
+Facebook Ads,FPT,Đồng Nai,20-30 triệu,>5 năm,Part-time,2024-12-30,2024,12,False,True,False,Marketing,23.118018998555893,3
+Kế toán trưởng,VNG,Bình Dương,20-30 triệu,1-2 năm,Remote,2024-10-02,2024,10,False,False,False,Other,29.068925968178768,1
+Tuyển dụng,BIDV,Hà Nội,10-15 triệu,Không yêu cầu,Full-time,2024-10-25,2024,10,False,False,False,Other,13.6431588331683,0
+Facebook Ads,VinGroup,Hà Nội,15-20 triệu,>5 năm,Remote,2024-04-13,2024,4,False,True,False,Marketing,17.179585468098193,3
+Content Marketing,Techcombank,Hà Nội,20-30 triệu,Không yêu cầu,Remote,2024-11-15,2024,11,False,True,False,Marketing,25.946416571689163,0
+DevOps Engineer,Viettel,Đà Nẵng,20-30 triệu,1-2 năm,Remote,2024-10-24,2024,10,True,False,False,IT,24.396590966608727,1
+HR Manager,VPBank,Đà Nẵng,10-15 triệu,3-5 năm,Remote,2024-08-16,2024,8,False,False,False,Other,10.296775232397495,2
+Kinh doanh B2B,Techcombank,Đồng Nai,20-30 triệu,>5 năm,Part-time,2024-04-18,2024,4,False,False,True,Sales,26.066864075388835,3
+Sales Manager,Techcombank,Đà Nẵng,30+ triệu,1-2 năm,Part-time,2024-08-24,2024,8,False,False,True,Sales,39.21666527572647,1
+Social Media,FPT,Đà Nẵng,10-15 triệu,>5 năm,Part-time,2024-09-23,2024,9,False,True,False,Marketing,11.586289324947096,3
+Kế toán trưởng,Viettel,Bình Dương,20-30 triệu,>5 năm,Full-time,2024-07-24,2024,7,False,False,False,Other,24.603746237231707,3
+Facebook Ads,MBBank,Hà Nội,15-20 triệu,3-5 năm,Remote,2024-02-06,2024,2,False,True,False,Marketing,18.04439428418036,2
+Google Ads,MBBank,Đồng Nai,20-30 triệu,3-5 năm,Part-time,2024-06-29,2024,6,False,True,False,Marketing,22.18659160398517,2
+Account Manager,Viettel,TP. HCM,20-30 triệu,3-5 năm,Remote,2024-06-12,2024,6,False,False,True,Sales,23.48131761391412,2
+Content Marketing,FPT,Đà Nẵng,10-15 triệu,3-5 năm,Remote,2024-08-29,2024,8,False,True,False,Marketing,13.269617965427232,2
+Business Development,VNG,Hà Nội,30+ triệu,Không yêu cầu,Remote,2024-01-03,2024,1,False,False,True,Sales,34.350522183337716,0
+Giảng viên IT,BIDV,Đồng Nai,15-20 triệu,3-5 năm,Full-time,2024-05-28,2024,5,True,False,False,IT,16.15139936924473,2
+Lập trình viên Java,Viettel,Hà Nội,20-30 triệu,3-5 năm,Part-time,2024-04-21,2024,4,True,False,False,IT,20.443153532067658,2
+Social Media,Viettel,Hà Nội,15-20 triệu,1-2 năm,Part-time,2024-12-03,2024,12,False,True,False,Marketing,19.81657096116044,1
+UI/UX Designer,BIDV,Hà Nội,20-30 triệu,Không yêu cầu,Full-time,2024-12-31,2024,12,False,False,False,Other,22.37918359388703,0
+Sales Manager,MBBank,Hà Nội,10-15 triệu,3-5 năm,Part-time,2024-10-26,2024,10,False,False,True,Sales,14.852305441627186,2
+Google Ads,Techcombank,Hà Nội,10-15 triệu,Không yêu cầu,Part-time,2024-03-04,2024,3,False,True,False,Marketing,12.435773412530471,0
+Fullstack Developer,Viettel,Đà Nẵng,15-20 triệu,>5 năm,Full-time,2024-10-19,2024,10,True,False,False,IT,18.524349847184208,3
+UI/UX Designer,BIDV,Hà Nội,15-20 triệu,3-5 năm,Full-time,2024-06-07,2024,6,False,False,False,Other,17.531181680471985,2
+Social Media,VNG,Hà Nội,30+ triệu,3-5 năm,Remote,2024-09-28,2024,9,False,True,False,Marketing,44.78331087814786,2
+Sales Manager,BIDV,Đà Nẵng,15-20 triệu,Không yêu cầu,Remote,2024-08-15,2024,8,False,False,True,Sales,16.93265581848202,0
+Giảng viên IT,FPT,Bình Dương,30+ triệu,3-5 năm,Remote,2024-10-29,2024,10,True,False,False,IT,42.74574509009133,2
+Account Manager,VNG,Hà Nội,30+ triệu,>5 năm,Full-time,2024-07-25,2024,7,False,False,True,Sales,39.39865369848368,3
+UI/UX Designer,FPT,Hà Nội,15-20 triệu,>5 năm,Remote,2024-04-01,2024,4,False,False,False,Other,16.84598221538402,3
+Giảng viên IT,VNG,Hà Nội,20-30 triệu,1-2 năm,Full-time,2024-05-16,2024,5,True,False,False,IT,28.68280112636026,1
+Fullstack Developer,MBBank,TP. HCM,15-20 triệu,Không yêu cầu,Part-time,2024-06-16,2024,6,True,False,False,IT,16.67846545345158,0
+Content Marketing,Viettel,Đà Nẵng,10-15 triệu,3-5 năm,Part-time,2024-06-01,2024,6,False,True,False,Marketing,10.624230625964074,2
+HR Manager,MBBank,Đồng Nai,30+ triệu,3-5 năm,Full-time,2024-05-31,2024,5,False,False,False,Other,39.07185927271425,2
+Kế toán trưởng,VNG,Đồng Nai,20-30 triệu,3-5 năm,Remote,2024-12-18,2024,12,False,False,False,Other,21.786666582014828,2
+Content Marketing,FPT,Bình Dương,10-15 triệu,>5 năm,Full-time,2024-03-01,2024,3,False,True,False,Marketing,13.261542364217705,3
+Google Ads,MBBank,TP. HCM,10-15 triệu,1-2 năm,Remote,2024-05-12,2024,5,False,True,False,Marketing,12.213646175552967,1
+Key Account,MBBank,TP. HCM,10-15 triệu,3-5 năm,Part-time,2024-09-07,2024,9,False,False,True,Sales,11.118713056800802,2
+Content Marketing,VNG,Đà Nẵng,15-20 triệu,>5 năm,Remote,2024-06-22,2024,6,False,True,False,Marketing,19.35515345473258,3
+Sales Manager,BIDV,Đà Nẵng,15-20 triệu,3-5 năm,Part-time,2024-04-25,2024,4,False,False,True,Sales,15.539384151850085,2
